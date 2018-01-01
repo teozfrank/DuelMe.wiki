@@ -15,13 +15,8 @@
 * Player Permisson Nodes
 
 **duelme.player.*** - Access to all nodes below
-
 **duelme.player.info** - access to the duel command
-
 **duelme.player.accept** - allow a player to accept a duel
-
 **duelme.player.send** - allow a player to send a duel request
-
 **duelme.player.leave** - allow a player to leave a duel
-
 **duelme.player.list** - allow a player to list the duel arenas and there status(es)
