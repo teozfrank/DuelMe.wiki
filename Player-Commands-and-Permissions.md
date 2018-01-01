@@ -2,11 +2,11 @@
 
 **/duel** - shows information about plugin
 
-**/duel send <playername>** - sends a duel request to a player
+**/duel send playername** - sends a duel request to a player
 
-**/duel send <playername> <arena>** - sends a duel request to a player with a specified arena to play in.
+**/duel send playername arena** - sends a duel request to a player with a specified arena to play in.
 
-**/duel accept <playername>** - accepts a duel request
+**/duel accept playername** - accepts a duel request
 
 **/duel leave** - leave a duel
 
