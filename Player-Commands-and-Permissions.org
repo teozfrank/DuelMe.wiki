@@ -1,8 +1,8 @@
-Player Commands
+* Player Commands
 
 */duel* - shows information about plugin
 
-*/duelsend <playername>* - sends a duel request to a player
+*/duel send <playername>* - sends a duel request to a player
 
 */duel send <playername> <arena>* - sends a duel request to a player with a specified arena to play in.
 
@@ -12,8 +12,9 @@ Player Commands
 
 */duel list* - lists duel arenas with their status(es)
 
-Player Permisson Nodes
-duelme.player.* - Access to all nodes below
+* Player Permisson Nodes
+
+*duelme.player.* - Access to all nodes below
 
 duelme.player.info - access to the duel command
 duelme.player.accept - allow a player to accept a duel
