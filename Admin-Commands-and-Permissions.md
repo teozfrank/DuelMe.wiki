@@ -1,12 +1,12 @@
 # Admin Commands
 
-    **/dueladmin create [duelarenaname]** - creates a duel arena with the given name
-    /dueladmin list - list the duel arenas
-    /dueladmin remove - remove a duel arena
-    /dueladmin addkill [player] - adds a player kill (for testing mysql stats)
-    /dueladmin adddeath [player] - adds a player death (for testing mysql stats)
-    /dueladmin setspawnpoint1 [duelarenaname] - Sets the spawnpoint of the first player in a duel.
-    /dueladmin setspawnpoint2 [duelarenaname] - Sets the spawnpoint of the second player in a duel.
+    **dueladmin create [duelarenaname]** - creates a duel arena with the given name
+    **dueladmin list** - list the duel arenas
+    dueladmin remove - remove a duel arena
+    dueladmin addkill [player] - adds a player kill (for testing mysql stats)
+    dueladmin adddeath [player] - adds a player death (for testing mysql stats)
+    dueladmin setspawnpoint1 [duelarenaname] - Sets the spawnpoint of the first player in a duel.
+    dueladmin setspawnpoint2 [duelarenaname] - Sets the spawnpoint of the second player in a duel.
 
 ***
 
